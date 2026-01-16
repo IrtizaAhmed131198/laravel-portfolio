@@ -164,3 +164,7 @@ footer { border-top: 1px solid rgba(255,255,255,0.1); padding: 40px 0; }
 #projects h5 {
     color: var(--accent-green) !important;
 }
+
+span.project-tag {
+    color: white !important;
+}
